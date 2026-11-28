@@ -53,6 +53,20 @@
       "m5",
       "pending",
       "D"
+    ],
+    [
+      "m4",
+      "score_correction",
+      1,
+      0
+    ],
+    [
+      "m5",
+      "final",
+      "D",
+      "E",
+      0,
+      1
     ]
   ],
   "issued": [
@@ -92,8 +106,15 @@
     },
     {
       "token": "K2",
-      "team": "A",
+      "team": "D",
       "status": "unissued"
     }
-  ]
+  ],
+  "fair_play": {
+    "A": 0,
+    "B": 3,
+    "C": 1,
+    "D": 2,
+    "E": 0
+  }
 }
