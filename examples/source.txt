@@ -1,0 +1,4 @@
+score pts = sum(win ? 3 : draw ? 1 : 0)
+rank by pts then opponent_pts then fair_play
+fold momentum = (prior + result) / 2 associative
+publish only complete matches

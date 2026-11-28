@@ -1,0 +1,99 @@
+{
+  "matches": [
+    [
+      "m1",
+      "A",
+      "B",
+      1,
+      0
+    ],
+    [
+      "m2",
+      "C",
+      "D",
+      1,
+      0
+    ],
+    [
+      "m3",
+      "A",
+      "D",
+      0,
+      1
+    ],
+    [
+      "m4",
+      "B",
+      "C",
+      0,
+      1
+    ]
+  ],
+  "partitions": [
+    [
+      "m1",
+      "m4"
+    ],
+    [
+      "m2",
+      "m3"
+    ]
+  ],
+  "events": [
+    [
+      "m2",
+      "duplicate"
+    ],
+    [
+      "m4",
+      "discipline_revoked",
+      "C"
+    ],
+    [
+      "m5",
+      "pending",
+      "D"
+    ]
+  ],
+  "issued": [
+    {
+      "rev": 1,
+      "place": 1,
+      "team": "C",
+      "token": "K1",
+      "claimed": true
+    }
+  ],
+  "algebra_checks": [
+    [
+      1,
+      0,
+      3
+    ],
+    [
+      3,
+      1,
+      0
+    ]
+  ],
+  "discipline": [
+    {
+      "id": "P4",
+      "match": "m4",
+      "team": "C",
+      "delta": -1
+    }
+  ],
+  "redemption": [
+    {
+      "token": "K1",
+      "team": "C",
+      "status": "claimed"
+    },
+    {
+      "token": "K2",
+      "team": "A",
+      "status": "unissued"
+    }
+  ]
+}
