@@ -1,0 +1,4410 @@
+{
+  "algebra_audit": [
+    {
+      "aggregate": "momentum",
+      "claims": [
+        {
+          "claimed": true,
+          "counterexample": {
+            "args": [
+              "1",
+              "0",
+              "3"
+            ],
+            "equal": false,
+            "law": "associative",
+            "left": "7/4",
+            "note": "f(f(a,b),c) ≠ f(a,f(b,c))，结合律声明被该记录组合证伪",
+            "primitive": "((prior + result) / 2)",
+            "right": "5/4",
+            "source": "scenario_check"
+          },
+          "expression": "((prior + result) / 2)",
+          "holds": false,
+          "law": "associative",
+          "primitive": "momentum.step = ((prior + result) / 2)",
+          "search_counterexample": {
+            "args": [
+              "0",
+              "0",
+              "1"
+            ],
+            "equal": false,
+            "law": "associative",
+            "left": "1/2",
+            "note": "f(f(a,b),c) ≠ f(a,f(b,c))，结合律声明被该记录组合证伪",
+            "primitive": "((prior + result) / 2)",
+            "right": "1/4",
+            "source": "search"
+          },
+          "supplied_checks": [
+            {
+              "args": [
+                "1",
+                "0",
+                "3"
+              ],
+              "equal": false,
+              "law": "associative",
+              "left": "7/4",
+              "note": "f(f(a,b),c) ≠ f(a,f(b,c))，结合律声明被该记录组合证伪",
+              "primitive": "((prior + result) / 2)",
+              "right": "5/4",
+              "source": "scenario_check"
+            },
+            {
+              "args": [
+                "3",
+                "1",
+                "0"
+              ],
+              "equal": false,
+              "law": "associative",
+              "left": "1",
+              "note": "f(f(a,b),c) ≠ f(a,f(b,c))，结合律声明被该记录组合证伪",
+              "primitive": "((prior + result) / 2)",
+              "right": "7/4",
+              "source": "scenario_check"
+            }
+          ],
+          "verdict": "声明不成立：存在合法记录组合使该原语不满足结合律"
+        }
+      ],
+      "expression": "((prior + result) / 2)",
+      "kind": "fold",
+      "line": 3
+    }
+  ],
+  "algebra_verdict": {
+    "counterexample": {
+      "args": [
+        "1",
+        "0",
+        "3"
+      ],
+      "equal": false,
+      "law": "associative",
+      "left": "7/4",
+      "note": "f(f(a,b),c) ≠ f(a,f(b,c))，结合律声明被该记录组合证伪",
+      "primitive": "((prior + result) / 2)",
+      "right": "5/4",
+      "source": "scenario_check"
+    },
+    "false_claim_found": true,
+    "message": "源码中声明的代数定律存在合法记录组合反例，已给出原语与具体反例；该指标改在有完备次序的端点执行",
+    "primitive": "momentum.step = ((prior + result) / 2)"
+  },
+  "correction_diff": {
+    "change_rows": [
+      {
+        "correction_stage_rank": 2,
+        "final_rank": 1,
+        "issued_rank": 2,
+        "key_history_final": [
+          {
+            "keys": [
+              "pts"
+            ],
+            "rank": 1
+          },
+          {
+            "keys": [
+              "pts",
+              "opponent_pts"
+            ],
+            "rank": 1
+          },
+          {
+            "keys": [
+              "pts",
+              "opponent_pts",
+              "fair_play"
+            ],
+            "rank": 1
+          }
+        ],
+        "match_causes": [
+          {
+            "changed": true,
+            "detail": "比赛 m5 完赛登记：D 0:1 E（与先前 pending 记录核对一致）",
+            "event": "final",
+            "match": "m5",
+            "rank_after": 1,
+            "rank_before": 2,
+            "stage": "m5_final"
+          }
+        ],
+        "movement": "up",
+        "position_delta": 1,
+        "sanction_causes": [],
+        "team": "D",
+        "tiebreak_causes": [
+          {
+            "decision": "B 与 D 在前面的比较项上同值，由 fair_play：3 对 2 分出先后",
+            "key": "fair_play",
+            "opponent": "B",
+            "role": "lower",
+            "stage": "after_m4_correction",
+            "team_value": "2"
+          },
+          {
+            "decision": "D 与 C 在前面的比较项上同值，由 fair_play：2 对 1 分出先后",
+            "key": "fair_play",
+            "opponent": "C",
+            "role": "higher",
+            "stage": "after_m4_correction",
+            "team_value": "2"
+          },
+          {
+            "decision": "D 与 B 在前面的比较项上同值，由 opponent_pts：9 对 6 分出先后",
+            "key": "opponent_pts",
+            "opponent": "B",
+            "role": "higher",
+            "stage": "final",
+            "team_value": "9"
+          }
+        ]
+      },
+      {
+        "correction_stage_rank": 1,
+        "final_rank": 2,
+        "issued_rank": 4,
+        "key_history_final": [
+          {
+            "keys": [
+              "pts"
+            ],
+            "rank": 1
+          },
+          {
+            "keys": [
+              "pts",
+              "opponent_pts"
+            ],
+            "rank": 2
+          },
+          {
+            "keys": [
+              "pts",
+              "opponent_pts",
+              "fair_play"
+            ],
+            "rank": 2
+          }
+        ],
+        "match_causes": [
+          {
+            "changed": true,
+            "detail": "比赛 m4 比分更正 0:1 → 1:0（B vs C）；主队结果 home_loss → home_win",
+            "event": "score_correction",
+            "match": "m4",
+            "rank_after": 1,
+            "rank_before": 4,
+            "score_change": {
+              "from": [
+                0,
+                1
+              ],
+              "to": [
+                1,
+                0
+              ]
+            },
+            "stage": "m4_score_correction"
+          },
+          {
+            "changed": true,
+            "detail": "比赛 m5 完赛登记：D 0:1 E（与先前 pending 记录核对一致）",
+            "event": "final",
+            "match": "m5",
+            "rank_after": 2,
+            "rank_before": 1,
+            "stage": "m5_final"
+          }
+        ],
+        "movement": "up",
+        "position_delta": 2,
+        "sanction_causes": [],
+        "team": "B",
+        "tiebreak_causes": [
+          {
+            "decision": "B 与 D 在前面的比较项上同值，由 fair_play：3 对 2 分出先后",
+            "key": "fair_play",
+            "opponent": "D",
+            "role": "higher",
+            "stage": "after_m4_correction",
+            "team_value": "3"
+          },
+          {
+            "decision": "D 与 B 在前面的比较项上同值，由 opponent_pts：9 对 6 分出先后",
+            "key": "opponent_pts",
+            "opponent": "D",
+            "role": "lower",
+            "stage": "final",
+            "team_value": "6"
+          },
+          {
+            "decision": "B 与 C 在前面的比较项上同值，由 fair_play：3 对 1 分出先后",
+            "key": "fair_play",
+            "opponent": "C",
+            "role": "higher",
+            "stage": "final",
+            "team_value": "3"
+          }
+        ]
+      },
+      {
+        "correction_stage_rank": 3,
+        "final_rank": 3,
+        "issued_rank": 1,
+        "key_history_final": [
+          {
+            "keys": [
+              "pts"
+            ],
+            "rank": 1
+          },
+          {
+            "keys": [
+              "pts",
+              "opponent_pts"
+            ],
+            "rank": 2
+          },
+          {
+            "keys": [
+              "pts",
+              "opponent_pts",
+              "fair_play"
+            ],
+            "rank": 3
+          }
+        ],
+        "match_causes": [
+          {
+            "changed": true,
+            "detail": "比赛 m4 比分更正 0:1 → 1:0（B vs C）；主队结果 home_loss → home_win",
+            "event": "score_correction",
+            "match": "m4",
+            "rank_after": 3,
+            "rank_before": 1,
+            "score_change": {
+              "from": [
+                0,
+                1
+              ],
+              "to": [
+                1,
+                0
+              ]
+            },
+            "stage": "m4_score_correction"
+          }
+        ],
+        "movement": "down",
+        "position_delta": -2,
+        "sanction_causes": [
+          {
+            "changed": true,
+            "delta": -1,
+            "detail": "已与原始扣分事实核对一致：P4 记录 m4 对 C 的 delta=-1；判罚取消生效，该扣分不再计入有效总积分",
+            "event": "discipline_revoked",
+            "fact_id": "P4",
+            "match": "m4",
+            "rank_after_revocation": 3,
+            "rank_if_sanction_kept": 5,
+            "stage": "discipline_revoked"
+          }
+        ],
+        "team": "C",
+        "tiebreak_causes": [
+          {
+            "decision": "D 与 C 在前面的比较项上同值，由 fair_play：2 对 1 分出先后",
+            "key": "fair_play",
+            "opponent": "D",
+            "role": "lower",
+            "stage": "after_m4_correction",
+            "team_value": "1"
+          },
+          {
+            "decision": "C 与 A 在前面的比较项上同值，由 fair_play：1 对 0 分出先后",
+            "key": "fair_play",
+            "opponent": "A",
+            "role": "higher",
+            "stage": "after_m4_correction",
+            "team_value": "1"
+          },
+          {
+            "decision": "B 与 C 在前面的比较项上同值，由 fair_play：3 对 1 分出先后",
+            "key": "fair_play",
+            "opponent": "B",
+            "role": "lower",
+            "stage": "final",
+            "team_value": "1"
+          },
+          {
+            "decision": "C 与 A 在前面的比较项上同值，由 fair_play：1 对 0 分出先后",
+            "key": "fair_play",
+            "opponent": "A",
+            "role": "higher",
+            "stage": "final",
+            "team_value": "1"
+          }
+        ]
+      },
+      {
+        "correction_stage_rank": 4,
+        "final_rank": 4,
+        "issued_rank": 3,
+        "key_history_final": [
+          {
+            "keys": [
+              "pts"
+            ],
+            "rank": 1
+          },
+          {
+            "keys": [
+              "pts",
+              "opponent_pts"
+            ],
+            "rank": 2
+          },
+          {
+            "keys": [
+              "pts",
+              "opponent_pts",
+              "fair_play"
+            ],
+            "rank": 4
+          }
+        ],
+        "match_causes": [
+          {
+            "changed": true,
+            "detail": "比赛 m4 比分更正 0:1 → 1:0（B vs C）；主队结果 home_loss → home_win",
+            "event": "score_correction",
+            "match": "m4",
+            "rank_after": 4,
+            "rank_before": 3,
+            "score_change": {
+              "from": [
+                0,
+                1
+              ],
+              "to": [
+                1,
+                0
+              ]
+            },
+            "stage": "m4_score_correction"
+          }
+        ],
+        "movement": "down",
+        "position_delta": -1,
+        "sanction_causes": [],
+        "team": "A",
+        "tiebreak_causes": [
+          {
+            "decision": "C 与 A 在前面的比较项上同值，由 fair_play：1 对 0 分出先后",
+            "key": "fair_play",
+            "opponent": "C",
+            "role": "lower",
+            "stage": "after_m4_correction",
+            "team_value": "0"
+          },
+          {
+            "decision": "C 与 A 在前面的比较项上同值，由 fair_play：1 对 0 分出先后",
+            "key": "fair_play",
+            "opponent": "C",
+            "role": "lower",
+            "stage": "final",
+            "team_value": "0"
+          },
+          {
+            "decision": "A 与 E 在前面的比较项上同值，由 opponent_pts：6 对 3 分出先后",
+            "key": "opponent_pts",
+            "opponent": "E",
+            "role": "higher",
+            "stage": "final",
+            "team_value": "6"
+          }
+        ]
+      },
+      {
+        "correction_stage_rank": null,
+        "final_rank": 5,
+        "issued_rank": null,
+        "key_history_final": [
+          {
+            "keys": [
+              "pts"
+            ],
+            "rank": 1
+          },
+          {
+            "keys": [
+              "pts",
+              "opponent_pts"
+            ],
+            "rank": 5
+          },
+          {
+            "keys": [
+              "pts",
+              "opponent_pts",
+              "fair_play"
+            ],
+            "rank": 5
+          }
+        ],
+        "match_causes": [
+          {
+            "changed": true,
+            "detail": "比赛 m5 完赛登记：D 0:1 E（与先前 pending 记录核对一致）",
+            "event": "final",
+            "match": "m5",
+            "rank_after": 5,
+            "rank_before": null,
+            "stage": "m5_final"
+          }
+        ],
+        "movement": "new",
+        "position_delta": null,
+        "sanction_causes": [],
+        "team": "E",
+        "tiebreak_causes": [
+          {
+            "decision": "A 与 E 在前面的比较项上同值，由 opponent_pts：6 对 3 分出先后",
+            "key": "opponent_pts",
+            "opponent": "A",
+            "role": "lower",
+            "stage": "final",
+            "team_value": "3"
+          }
+        ]
+      }
+    ],
+    "correction_stage_adjacent_decisions": [
+      {
+        "deciding_key": "fair_play",
+        "higher": "B",
+        "higher_rank": 1,
+        "higher_value": "3",
+        "key_chain": [
+          "pts",
+          "opponent_pts",
+          "fair_play"
+        ],
+        "lower": "D",
+        "lower_rank": 2,
+        "lower_value": "2",
+        "note": "B 与 D 在前面的比较项上同值，由 fair_play：3 对 2 分出先后"
+      },
+      {
+        "deciding_key": "fair_play",
+        "higher": "D",
+        "higher_rank": 2,
+        "higher_value": "2",
+        "key_chain": [
+          "pts",
+          "opponent_pts",
+          "fair_play"
+        ],
+        "lower": "C",
+        "lower_rank": 3,
+        "lower_value": "1",
+        "note": "D 与 C 在前面的比较项上同值，由 fair_play：2 对 1 分出先后"
+      },
+      {
+        "deciding_key": "fair_play",
+        "higher": "C",
+        "higher_rank": 3,
+        "higher_value": "1",
+        "key_chain": [
+          "pts",
+          "opponent_pts",
+          "fair_play"
+        ],
+        "lower": "A",
+        "lower_rank": 4,
+        "lower_value": "0",
+        "note": "C 与 A 在前面的比较项上同值，由 fair_play：1 对 0 分出先后"
+      }
+    ],
+    "counterfactuals": {
+      "keep_p4_sanction": {
+        "complete": true,
+        "key_order": [
+          "pts",
+          "opponent_pts",
+          "fair_play"
+        ],
+        "missing_groups": [],
+        "order": [
+          "D",
+          "A",
+          "B",
+          "E",
+          "C"
+        ],
+        "pending_matches": [],
+        "provisional": false,
+        "rows": [
+          {
+            "key_text": {
+              "fair_play": "2",
+              "opponent_pts": "8",
+              "pts": "3"
+            },
+            "key_values": {
+              "fair_play": "2",
+              "opponent_pts": "8",
+              "pts": "3"
+            },
+            "played": 3,
+            "rank": 1,
+            "reasons": [],
+            "status": "announced",
+            "tainted_keys": {},
+            "team": "D",
+            "tied_with": []
+          },
+          {
+            "key_text": {
+              "fair_play": "0",
+              "opponent_pts": "6",
+              "pts": "3"
+            },
+            "key_values": {
+              "fair_play": "0",
+              "opponent_pts": "6",
+              "pts": "3"
+            },
+            "played": 2,
+            "rank": 2,
+            "reasons": [],
+            "status": "announced",
+            "tainted_keys": {},
+            "team": "A",
+            "tied_with": []
+          },
+          {
+            "key_text": {
+              "fair_play": "3",
+              "opponent_pts": "5",
+              "pts": "3"
+            },
+            "key_values": {
+              "fair_play": "3",
+              "opponent_pts": "5",
+              "pts": "3"
+            },
+            "played": 2,
+            "rank": 3,
+            "reasons": [],
+            "status": "announced",
+            "tainted_keys": {},
+            "team": "B",
+            "tied_with": []
+          },
+          {
+            "key_text": {
+              "fair_play": "0",
+              "opponent_pts": "3",
+              "pts": "3"
+            },
+            "key_values": {
+              "fair_play": "0",
+              "opponent_pts": "3",
+              "pts": "3"
+            },
+            "played": 1,
+            "rank": 4,
+            "reasons": [],
+            "status": "announced",
+            "tainted_keys": {},
+            "team": "E",
+            "tied_with": []
+          },
+          {
+            "key_text": {
+              "fair_play": "1",
+              "opponent_pts": "6",
+              "pts": "2"
+            },
+            "key_values": {
+              "fair_play": "1",
+              "opponent_pts": "6",
+              "pts": "2"
+            },
+            "played": 2,
+            "rank": 5,
+            "reasons": [],
+            "status": "announced",
+            "tainted_keys": {},
+            "team": "C",
+            "tied_with": []
+          }
+        ],
+        "stages": [
+          {
+            "keys": [
+              "pts"
+            ],
+            "order": [
+              "A",
+              "B",
+              "D",
+              "E",
+              "C"
+            ],
+            "ranks": {
+              "A": 1,
+              "B": 1,
+              "C": 5,
+              "D": 1,
+              "E": 1
+            }
+          },
+          {
+            "keys": [
+              "pts",
+              "opponent_pts"
+            ],
+            "order": [
+              "D",
+              "A",
+              "B",
+              "E",
+              "C"
+            ],
+            "ranks": {
+              "A": 2,
+              "B": 3,
+              "C": 5,
+              "D": 1,
+              "E": 4
+            }
+          },
+          {
+            "keys": [
+              "pts",
+              "opponent_pts",
+              "fair_play"
+            ],
+            "order": [
+              "D",
+              "A",
+              "B",
+              "E",
+              "C"
+            ],
+            "ranks": {
+              "A": 2,
+              "B": 3,
+              "C": 5,
+              "D": 1,
+              "E": 4
+            }
+          }
+        ],
+        "undecided": []
+      },
+      "missing_m5_group": {
+        "complete": true,
+        "key_order": [
+          "pts",
+          "opponent_pts",
+          "fair_play"
+        ],
+        "missing_groups": [],
+        "order": [
+          "B",
+          "D",
+          "C",
+          "A"
+        ],
+        "pending_matches": [],
+        "provisional": false,
+        "rows": [
+          {
+            "key_text": {
+              "fair_play": "3",
+              "opponent_pts": "6",
+              "pts": "3"
+            },
+            "key_values": {
+              "fair_play": "3",
+              "opponent_pts": "6",
+              "pts": "3"
+            },
+            "played": 2,
+            "rank": 1,
+            "reasons": [],
+            "status": "announced",
+            "tainted_keys": {},
+            "team": "B",
+            "tied_with": []
+          },
+          {
+            "key_text": {
+              "fair_play": "2",
+              "opponent_pts": "6",
+              "pts": "3"
+            },
+            "key_values": {
+              "fair_play": "2",
+              "opponent_pts": "6",
+              "pts": "3"
+            },
+            "played": 2,
+            "rank": 2,
+            "reasons": [],
+            "status": "announced",
+            "tainted_keys": {},
+            "team": "D",
+            "tied_with": []
+          },
+          {
+            "key_text": {
+              "fair_play": "1",
+              "opponent_pts": "6",
+              "pts": "3"
+            },
+            "key_values": {
+              "fair_play": "1",
+              "opponent_pts": "6",
+              "pts": "3"
+            },
+            "played": 2,
+            "rank": 3,
+            "reasons": [],
+            "status": "announced",
+            "tainted_keys": {},
+            "team": "C",
+            "tied_with": []
+          },
+          {
+            "key_text": {
+              "fair_play": "0",
+              "opponent_pts": "6",
+              "pts": "3"
+            },
+            "key_values": {
+              "fair_play": "0",
+              "opponent_pts": "6",
+              "pts": "3"
+            },
+            "played": 2,
+            "rank": 4,
+            "reasons": [],
+            "status": "announced",
+            "tainted_keys": {},
+            "team": "A",
+            "tied_with": []
+          }
+        ],
+        "stages": [
+          {
+            "keys": [
+              "pts"
+            ],
+            "order": [
+              "A",
+              "B",
+              "C",
+              "D"
+            ],
+            "ranks": {
+              "A": 1,
+              "B": 1,
+              "C": 1,
+              "D": 1
+            }
+          },
+          {
+            "keys": [
+              "pts",
+              "opponent_pts"
+            ],
+            "order": [
+              "A",
+              "B",
+              "C",
+              "D"
+            ],
+            "ranks": {
+              "A": 1,
+              "B": 1,
+              "C": 1,
+              "D": 1
+            }
+          },
+          {
+            "keys": [
+              "pts",
+              "opponent_pts",
+              "fair_play"
+            ],
+            "order": [
+              "B",
+              "D",
+              "C",
+              "A"
+            ],
+            "ranks": {
+              "A": 4,
+              "B": 1,
+              "C": 3,
+              "D": 2
+            }
+          }
+        ],
+        "undecided": []
+      },
+      "revert_m4_to_original": {
+        "complete": true,
+        "key_order": [
+          "pts",
+          "opponent_pts",
+          "fair_play"
+        ],
+        "missing_groups": [],
+        "order": [
+          "C",
+          "D",
+          "A",
+          "E",
+          "B"
+        ],
+        "pending_matches": [],
+        "provisional": false,
+        "rows": [
+          {
+            "key_text": {
+              "fair_play": "1",
+              "opponent_pts": "3",
+              "pts": "6"
+            },
+            "key_values": {
+              "fair_play": "1",
+              "opponent_pts": "3",
+              "pts": "6"
+            },
+            "played": 2,
+            "rank": 1,
+            "reasons": [],
+            "status": "announced",
+            "tainted_keys": {},
+            "team": "C",
+            "tied_with": []
+          },
+          {
+            "key_text": {
+              "fair_play": "2",
+              "opponent_pts": "12",
+              "pts": "3"
+            },
+            "key_values": {
+              "fair_play": "2",
+              "opponent_pts": "12",
+              "pts": "3"
+            },
+            "played": 3,
+            "rank": 2,
+            "reasons": [],
+            "status": "announced",
+            "tainted_keys": {},
+            "team": "D",
+            "tied_with": []
+          },
+          {
+            "key_text": {
+              "fair_play": "0",
+              "opponent_pts": "3",
+              "pts": "3"
+            },
+            "key_values": {
+              "fair_play": "0",
+              "opponent_pts": "3",
+              "pts": "3"
+            },
+            "played": 2,
+            "rank": 3,
+            "reasons": [],
+            "status": "announced",
+            "tainted_keys": {},
+            "team": "A",
+            "tied_with": [
+              "E"
+            ]
+          },
+          {
+            "key_text": {
+              "fair_play": "0",
+              "opponent_pts": "3",
+              "pts": "3"
+            },
+            "key_values": {
+              "fair_play": "0",
+              "opponent_pts": "3",
+              "pts": "3"
+            },
+            "played": 1,
+            "rank": 3,
+            "reasons": [],
+            "status": "announced",
+            "tainted_keys": {},
+            "team": "E",
+            "tied_with": [
+              "A"
+            ]
+          },
+          {
+            "key_text": {
+              "fair_play": "3",
+              "opponent_pts": "9",
+              "pts": "0"
+            },
+            "key_values": {
+              "fair_play": "3",
+              "opponent_pts": "9",
+              "pts": "0"
+            },
+            "played": 2,
+            "rank": 5,
+            "reasons": [],
+            "status": "announced",
+            "tainted_keys": {},
+            "team": "B",
+            "tied_with": []
+          }
+        ],
+        "stages": [
+          {
+            "keys": [
+              "pts"
+            ],
+            "order": [
+              "C",
+              "A",
+              "D",
+              "E",
+              "B"
+            ],
+            "ranks": {
+              "A": 2,
+              "B": 5,
+              "C": 1,
+              "D": 2,
+              "E": 2
+            }
+          },
+          {
+            "keys": [
+              "pts",
+              "opponent_pts"
+            ],
+            "order": [
+              "C",
+              "D",
+              "A",
+              "E",
+              "B"
+            ],
+            "ranks": {
+              "A": 3,
+              "B": 5,
+              "C": 1,
+              "D": 2,
+              "E": 3
+            }
+          },
+          {
+            "keys": [
+              "pts",
+              "opponent_pts",
+              "fair_play"
+            ],
+            "order": [
+              "C",
+              "D",
+              "A",
+              "E",
+              "B"
+            ],
+            "ranks": {
+              "A": 3,
+              "B": 5,
+              "C": 1,
+              "D": 2,
+              "E": 3
+            }
+          }
+        ],
+        "undecided": []
+      }
+    },
+    "final_adjacent_decisions": [
+      {
+        "deciding_key": "opponent_pts",
+        "higher": "D",
+        "higher_rank": 1,
+        "higher_value": "9",
+        "key_chain": [
+          "pts",
+          "opponent_pts",
+          "fair_play"
+        ],
+        "lower": "B",
+        "lower_rank": 2,
+        "lower_value": "6",
+        "note": "D 与 B 在前面的比较项上同值，由 opponent_pts：9 对 6 分出先后"
+      },
+      {
+        "deciding_key": "fair_play",
+        "higher": "B",
+        "higher_rank": 2,
+        "higher_value": "3",
+        "key_chain": [
+          "pts",
+          "opponent_pts",
+          "fair_play"
+        ],
+        "lower": "C",
+        "lower_rank": 3,
+        "lower_value": "1",
+        "note": "B 与 C 在前面的比较项上同值，由 fair_play：3 对 1 分出先后"
+      },
+      {
+        "deciding_key": "fair_play",
+        "higher": "C",
+        "higher_rank": 3,
+        "higher_value": "1",
+        "key_chain": [
+          "pts",
+          "opponent_pts",
+          "fair_play"
+        ],
+        "lower": "A",
+        "lower_rank": 4,
+        "lower_value": "0",
+        "note": "C 与 A 在前面的比较项上同值，由 fair_play：1 对 0 分出先后"
+      },
+      {
+        "deciding_key": "opponent_pts",
+        "higher": "A",
+        "higher_rank": 4,
+        "higher_value": "6",
+        "key_chain": [
+          "pts",
+          "opponent_pts",
+          "fair_play"
+        ],
+        "lower": "E",
+        "lower_rank": 5,
+        "lower_value": "3",
+        "note": "A 与 E 在前面的比较项上同值，由 opponent_pts：6 对 3 分出先后"
+      }
+    ],
+    "from_revision": 1,
+    "to_revision": 2
+  },
+  "event_handling": [
+    {
+      "action": "ignored_duplicate",
+      "changes": {
+        "duplicate_count": 1,
+        "record_fingerprint": "735bcc48d9a45086"
+      },
+      "detail": "比赛 m2 的比分重送与在录记录一致（记录指纹 735bcc48d9a45086），按幂等重送忽略，不改变榜单",
+      "index": 0,
+      "kind": "duplicate",
+      "match_id": "m2",
+      "ok": true,
+      "raw": [
+        "m2",
+        "duplicate"
+      ]
+    },
+    {
+      "action": "sanction_revoked",
+      "changes": {
+        "delta": -1,
+        "fact_id": "P4",
+        "revoked": true,
+        "team": "C"
+      },
+      "detail": "已与原始扣分事实核对一致：P4 记录 m4 对 C 的 delta=-1；判罚取消生效，该扣分不再计入有效总积分",
+      "index": 1,
+      "kind": "discipline_revoked",
+      "match_id": "m4",
+      "ok": true,
+      "raw": [
+        "m4",
+        "discipline_revoked",
+        "C"
+      ]
+    },
+    {
+      "action": "match_marked_pending",
+      "changes": {
+        "status": "pending",
+        "team": "D"
+      },
+      "detail": "比赛 m5 登记为未完赛（上报队 D，对手与比分待 final）",
+      "index": 2,
+      "kind": "pending",
+      "match_id": "m5",
+      "ok": true,
+      "raw": [
+        "m5",
+        "pending",
+        "D"
+      ]
+    },
+    {
+      "action": "score_corrected",
+      "changes": {
+        "from": [
+          0,
+          1
+        ],
+        "home_result_after": "home_win",
+        "home_result_before": "home_loss",
+        "revision": 1,
+        "to": [
+          1,
+          0
+        ],
+        "winner_changed": true
+      },
+      "detail": "比赛 m4 比分更正 0:1 → 1:0（B vs C）；主队结果 home_loss → home_win",
+      "index": 3,
+      "kind": "score_correction",
+      "match_id": "m4",
+      "ok": true,
+      "raw": [
+        "m4",
+        "score_correction",
+        1,
+        0
+      ]
+    },
+    {
+      "action": "match_finalized",
+      "changes": {
+        "reconciled_pending": true,
+        "row": [
+          "m5",
+          "D",
+          "E",
+          0,
+          1
+        ]
+      },
+      "detail": "比赛 m5 完赛登记：D 0:1 E（与先前 pending 记录核对一致）",
+      "index": 4,
+      "kind": "final",
+      "match_id": "m5",
+      "ok": true,
+      "raw": [
+        "m5",
+        "final",
+        "D",
+        "E",
+        0,
+        1
+      ]
+    }
+  ],
+  "event_order_check": {
+    "all_consistent": true,
+    "canonical_fingerprint": "422359f99bcbbb11",
+    "orders": [
+      {
+        "consistent_with_canonical": true,
+        "final_order": [
+          "D",
+          "B",
+          "C",
+          "A",
+          "E"
+        ],
+        "fingerprint": "422359f99bcbbb11",
+        "order": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "consistent_with_canonical": true,
+        "final_order": [
+          "D",
+          "B",
+          "C",
+          "A",
+          "E"
+        ],
+        "fingerprint": "422359f99bcbbb11",
+        "order": [
+          4,
+          3,
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "consistent_with_canonical": true,
+        "final_order": [
+          "D",
+          "B",
+          "C",
+          "A",
+          "E"
+        ],
+        "fingerprint": "422359f99bcbbb11",
+        "order": [
+          3,
+          1,
+          0,
+          4,
+          2
+        ]
+      },
+      {
+        "consistent_with_canonical": true,
+        "final_order": [
+          "D",
+          "B",
+          "C",
+          "A",
+          "E"
+        ],
+        "fingerprint": "422359f99bcbbb11",
+        "order": [
+          2,
+          4,
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "consistent_with_canonical": true,
+        "final_order": [
+          "D",
+          "B",
+          "C",
+          "A",
+          "E"
+        ],
+        "fingerprint": "422359f99bcbbb11",
+        "order": [
+          4,
+          2,
+          1,
+          3,
+          0
+        ]
+      }
+    ]
+  },
+  "issued_review": {
+    "checks": [
+      {
+        "detail": "按最初比赛记录与当时有效判罚重新计算，名次一致",
+        "expected": 1,
+        "name": "rev=1 第 1 名是 C",
+        "ok": true,
+        "recomputed": 1
+      },
+      {
+        "expected": {
+          "claimed": true,
+          "team": "C",
+          "token": "K1"
+        },
+        "name": "回执 K1 归属 C 且状态与 issued 一致",
+        "ok": true,
+        "recomputed": {
+          "history": [],
+          "rank_at_issue": 1,
+          "source_rev": 1,
+          "status": "claimed",
+          "team": "C",
+          "token": "K1"
+        }
+      }
+    ],
+    "issued_records": [
+      {
+        "claimed": true,
+        "place": 1,
+        "rev": 1,
+        "team": "C",
+        "token": "K1"
+      }
+    ],
+    "principle": "已发结果按发出时的原始裁决与有效事实复查；后续更正只产生新修订版，不改写 rev=1",
+    "recomputed_order": [
+      "C",
+      "D",
+      "A",
+      "B"
+    ],
+    "recomputed_rows": [
+      {
+        "key_text": {
+          "fair_play": "1",
+          "opponent_pts": "3",
+          "pts": "5"
+        },
+        "key_values": {
+          "fair_play": "1",
+          "opponent_pts": "3",
+          "pts": "5"
+        },
+        "played": 2,
+        "rank": 1,
+        "reasons": [],
+        "status": "announced",
+        "tainted_keys": {},
+        "team": "C",
+        "tied_with": []
+      },
+      {
+        "key_text": {
+          "fair_play": "2",
+          "opponent_pts": "8",
+          "pts": "3"
+        },
+        "key_values": {
+          "fair_play": "2",
+          "opponent_pts": "8",
+          "pts": "3"
+        },
+        "played": 2,
+        "rank": 2,
+        "reasons": [],
+        "status": "announced",
+        "tainted_keys": {},
+        "team": "D",
+        "tied_with": []
+      },
+      {
+        "key_text": {
+          "fair_play": "0",
+          "opponent_pts": "3",
+          "pts": "3"
+        },
+        "key_values": {
+          "fair_play": "0",
+          "opponent_pts": "3",
+          "pts": "3"
+        },
+        "played": 2,
+        "rank": 3,
+        "reasons": [],
+        "status": "announced",
+        "tainted_keys": {},
+        "team": "A",
+        "tied_with": []
+      },
+      {
+        "key_text": {
+          "fair_play": "3",
+          "opponent_pts": "8",
+          "pts": "0"
+        },
+        "key_values": {
+          "fair_play": "3",
+          "opponent_pts": "8",
+          "pts": "0"
+        },
+        "played": 2,
+        "rank": 4,
+        "reasons": [],
+        "status": "announced",
+        "tainted_keys": {},
+        "team": "B",
+        "tied_with": []
+      }
+    ],
+    "verified": true
+  },
+  "load_info": {
+    "fingerprint_verified": true,
+    "folder": "examples",
+    "manifest": {
+      "sha256": {
+        "scenario.json": "72717f6cdc93bd158d5dfbe248f0d19d4099940a694b7d5cb5456949c1bbb2ef",
+        "source.txt": "ee2ae4f72cd34891050c4d238befbb2664d79892b2f59a280ae9a1769bad4dec"
+      }
+    }
+  },
+  "program": {
+    "aggregates": [
+      {
+        "algebra": null,
+        "claims": [],
+        "expression": "sum((win ? 3 : (draw ? 1 : 0)))",
+        "identity": 0,
+        "kind": "score",
+        "line": 1,
+        "merge_kind": "sum",
+        "merge_op": "+",
+        "name": "pts",
+        "reasons": [
+          "逐记录表达式只依赖单条记录与主队视角谓词；局部求和满足结合/交换，任意分组后合并结果相同"
+        ],
+        "segment_safe": true
+      },
+      {
+        "algebra": {
+          "aggregate": "momentum",
+          "claims": [
+            {
+              "claimed": true,
+              "counterexample": {
+                "args": [
+                  "1",
+                  "0",
+                  "3"
+                ],
+                "equal": false,
+                "law": "associative",
+                "left": "7/4",
+                "note": "f(f(a,b),c) ≠ f(a,f(b,c))，结合律声明被该记录组合证伪",
+                "primitive": "((prior + result) / 2)",
+                "right": "5/4",
+                "source": "scenario_check"
+              },
+              "expression": "((prior + result) / 2)",
+              "holds": false,
+              "law": "associative",
+              "primitive": "momentum.step = ((prior + result) / 2)",
+              "search_counterexample": {
+                "args": [
+                  "0",
+                  "0",
+                  "1"
+                ],
+                "equal": false,
+                "law": "associative",
+                "left": "1/2",
+                "note": "f(f(a,b),c) ≠ f(a,f(b,c))，结合律声明被该记录组合证伪",
+                "primitive": "((prior + result) / 2)",
+                "right": "1/4",
+                "source": "search"
+              },
+              "supplied_checks": [
+                {
+                  "args": [
+                    "1",
+                    "0",
+                    "3"
+                  ],
+                  "equal": false,
+                  "law": "associative",
+                  "left": "7/4",
+                  "note": "f(f(a,b),c) ≠ f(a,f(b,c))，结合律声明被该记录组合证伪",
+                  "primitive": "((prior + result) / 2)",
+                  "right": "5/4",
+                  "source": "scenario_check"
+                },
+                {
+                  "args": [
+                    "3",
+                    "1",
+                    "0"
+                  ],
+                  "equal": false,
+                  "law": "associative",
+                  "left": "1",
+                  "note": "f(f(a,b),c) ≠ f(a,f(b,c))，结合律声明被该记录组合证伪",
+                  "primitive": "((prior + result) / 2)",
+                  "right": "7/4",
+                  "source": "scenario_check"
+                }
+              ],
+              "verdict": "声明不成立：存在合法记录组合使该原语不满足结合律"
+            }
+          ],
+          "expression": "((prior + result) / 2)",
+          "kind": "fold",
+          "line": 3
+        },
+        "claims": [
+          "associative"
+        ],
+        "expression": "((prior + result) / 2)",
+        "identity": null,
+        "kind": "fold",
+        "line": 3,
+        "merge_kind": "ordered_fold",
+        "merge_op": null,
+        "name": "momentum",
+        "reasons": [
+          "声明的 associative 定律被反例证伪：原语 momentum.step = ((prior + result) / 2)；反例组合 ['1', '0', '3']，两种次序结果 7/4 ≠ 5/4；该指标依赖固定次序，必须在具备完备次序的端点执行"
+        ],
+        "segment_safe": false
+      }
+    ],
+    "algebra_audit": [
+      {
+        "aggregate": "momentum",
+        "claims": [
+          {
+            "claimed": true,
+            "counterexample": {
+              "args": [
+                "1",
+                "0",
+                "3"
+              ],
+              "equal": false,
+              "law": "associative",
+              "left": "7/4",
+              "note": "f(f(a,b),c) ≠ f(a,f(b,c))，结合律声明被该记录组合证伪",
+              "primitive": "((prior + result) / 2)",
+              "right": "5/4",
+              "source": "scenario_check"
+            },
+            "expression": "((prior + result) / 2)",
+            "holds": false,
+            "law": "associative",
+            "primitive": "momentum.step = ((prior + result) / 2)",
+            "search_counterexample": {
+              "args": [
+                "0",
+                "0",
+                "1"
+              ],
+              "equal": false,
+              "law": "associative",
+              "left": "1/2",
+              "note": "f(f(a,b),c) ≠ f(a,f(b,c))，结合律声明被该记录组合证伪",
+              "primitive": "((prior + result) / 2)",
+              "right": "1/4",
+              "source": "search"
+            },
+            "supplied_checks": [
+              {
+                "args": [
+                  "1",
+                  "0",
+                  "3"
+                ],
+                "equal": false,
+                "law": "associative",
+                "left": "7/4",
+                "note": "f(f(a,b),c) ≠ f(a,f(b,c))，结合律声明被该记录组合证伪",
+                "primitive": "((prior + result) / 2)",
+                "right": "5/4",
+                "source": "scenario_check"
+              },
+              {
+                "args": [
+                  "3",
+                  "1",
+                  "0"
+                ],
+                "equal": false,
+                "law": "associative",
+                "left": "1",
+                "note": "f(f(a,b),c) ≠ f(a,f(b,c))，结合律声明被该记录组合证伪",
+                "primitive": "((prior + result) / 2)",
+                "right": "7/4",
+                "source": "scenario_check"
+              }
+            ],
+            "verdict": "声明不成立：存在合法记录组合使该原语不满足结合律"
+          }
+        ],
+        "expression": "((prior + result) / 2)",
+        "kind": "fold",
+        "line": 3
+      }
+    ],
+    "fingerprint": "58e5cfd612a90068",
+    "publish": {
+      "complete_only": true,
+      "min_matches": 1,
+      "raw": "publish only complete matches"
+    },
+    "rank": {
+      "keys": [
+        {
+          "direction": "desc",
+          "name": "pts",
+          "needs_global_endpoint": false,
+          "note": "引用可合并汇总 pts（sum）",
+          "role": "aggregate",
+          "segment_safe": true
+        },
+        {
+          "direction": "desc",
+          "name": "opponent_pts",
+          "needs_global_endpoint": true,
+          "note": "对手积分是对手球队当前有效总积分的汇总，依赖跨分段的全队总分与比赛关系图；各记分机的局部值不能直接排名，必须在合并后的全局端点计算",
+          "role": "opponent_summary",
+          "segment_safe": false
+        },
+        {
+          "direction": "desc",
+          "name": "fair_play",
+          "needs_global_endpoint": false,
+          "note": "外部输入的静态比较表（按队取值），随项目装入，合并不改变值",
+          "role": "external_table",
+          "segment_safe": true
+        }
+      ],
+      "lexicographic": true
+    },
+    "records": [],
+    "source": "score pts = sum(win ? 3 : draw ? 1 : 0)\nrank by pts then opponent_pts then fair_play\nfold momentum = (prior + result) / 2 associative\npublish only complete matches\n"
+  },
+  "project": "examples",
+  "redemption": {
+    "actions_performed": [
+      {
+        "action": "issue",
+        "status_after": "issued",
+        "team": "D",
+        "token": "K2"
+      },
+      {
+        "action": "claim",
+        "status_after": "claimed",
+        "team": "D",
+        "token": "K2"
+      }
+    ],
+    "after": {
+      "policy": [
+        "领取以已登记回执为准，更正榜不重写历史领取记录",
+        "受更正影响的旧名次领取保留在原球队（如 K1/C），不凭空转给新名次球队",
+        "未领取且名次独立可宣布的令牌（如 K2/D）继续兑现",
+        "重复领取请求幂等处理，不重复发放纪念品"
+      ],
+      "tokens": [
+        {
+          "current_rank": 3,
+          "disposition": "honored_historical_claim",
+          "history": [],
+          "note": "已凭回执 K1 向 C 兑现纪念品（对应修订版 rev=1 第 1 名）；更正改变名次也不追回、不把该领取转给其他球队",
+          "rank_at_issue": 1,
+          "source_rev": 1,
+          "status": "claimed",
+          "team": "C",
+          "token": "K1"
+        },
+        {
+          "current_rank": 1,
+          "disposition": "honored_historical_claim",
+          "history": [
+            {
+              "action": "issue",
+              "rank": 1,
+              "rev": 2
+            },
+            {
+              "action": "claim",
+              "rank": 1,
+              "rev": 2
+            }
+          ],
+          "note": "已凭回执 K2 向 D 兑现纪念品（对应修订版 rev=2 第 1 名）；更正改变名次也不追回、不把该领取转给其他球队",
+          "rank_at_issue": 1,
+          "source_rev": 2,
+          "status": "claimed",
+          "team": "D",
+          "token": "K2"
+        }
+      ]
+    },
+    "before": {
+      "policy": [
+        "领取以已登记回执为准，更正榜不重写历史领取记录",
+        "受更正影响的旧名次领取保留在原球队（如 K1/C），不凭空转给新名次球队",
+        "未领取且名次独立可宣布的令牌（如 K2/D）继续兑现",
+        "重复领取请求幂等处理，不重复发放纪念品"
+      ],
+      "tokens": [
+        {
+          "current_rank": 3,
+          "disposition": "honored_historical_claim",
+          "history": [],
+          "note": "已凭回执 K1 向 C 兑现纪念品（对应修订版 rev=1 第 1 名）；更正改变名次也不追回、不把该领取转给其他球队",
+          "rank_at_issue": 1,
+          "source_rev": 1,
+          "status": "claimed",
+          "team": "C",
+          "token": "K1"
+        },
+        {
+          "current_rank": 1,
+          "disposition": "redeemable_independent_rank",
+          "history": [
+            {
+              "action": "issue",
+              "rank": 1,
+              "rev": 2
+            },
+            {
+              "action": "claim",
+              "rank": 1,
+              "rev": 2
+            }
+          ],
+          "note": "令牌 K2 尚未发放，归属 D；该队当前名次 1，属于可独立兑现的名次，可办理发放/领取",
+          "rank_at_issue": null,
+          "source_rev": null,
+          "status": "unissued",
+          "team": "D",
+          "token": "K2"
+        }
+      ]
+    },
+    "ledger": {
+      "issued_revisions": [
+        {
+          "claimed": true,
+          "place": 1,
+          "rev": 1,
+          "team": "C",
+          "token": "K1"
+        }
+      ],
+      "tokens": [
+        {
+          "history": [],
+          "rank_at_issue": 1,
+          "source_rev": 1,
+          "status": "claimed",
+          "team": "C",
+          "token": "K1"
+        },
+        {
+          "history": [
+            {
+              "action": "issue",
+              "rank": 1,
+              "rev": 2
+            },
+            {
+              "action": "claim",
+              "rank": 1,
+              "rev": 2
+            }
+          ],
+          "rank_at_issue": 1,
+          "source_rev": 2,
+          "status": "claimed",
+          "team": "D",
+          "token": "K2"
+        }
+      ]
+    },
+    "transfer_guard": {
+      "k1_status": "claimed",
+      "k1_still_bound_to_C": true,
+      "k1_team": "C",
+      "k2_final_team": "D",
+      "k2_status_after_actions": "claimed",
+      "no_transfer_to_new_champion": true
+    }
+  },
+  "schema": "scorelang.correction-report/1",
+  "segments": {
+    "all_consistent": true,
+    "final_round": {
+      "description": "更正 m4 并补齐 m5 后的全部有效比赛",
+      "verification": {
+        "all_consistent": true,
+        "global_fingerprint": "422359f99bcbbb11",
+        "global_order": [
+          "D",
+          "B",
+          "C",
+          "A",
+          "E"
+        ],
+        "program_fingerprint": "58e5cfd612a90068",
+        "strategies": [
+          {
+            "consistent_with_global": true,
+            "fingerprint": "422359f99bcbbb11",
+            "groups": [
+              [
+                "m1",
+                "m2",
+                "m3",
+                "m4",
+                "m5"
+              ]
+            ],
+            "name": "final_one_group",
+            "order": [
+              "D",
+              "B",
+              "C",
+              "A",
+              "E"
+            ],
+            "segment_points": [
+              {
+                "local_board": null,
+                "local_order": null,
+                "match_counts": {
+                  "A": 2,
+                  "B": 2,
+                  "C": 2,
+                  "D": 3,
+                  "E": 1
+                },
+                "match_ids": [
+                  "m1",
+                  "m2",
+                  "m3",
+                  "m4",
+                  "m5"
+                ],
+                "name": "final_one_group:g1",
+                "team_points": {
+                  "A": "3",
+                  "B": "3",
+                  "C": "3",
+                  "D": "3",
+                  "E": "3"
+                }
+              }
+            ]
+          },
+          {
+            "consistent_with_global": true,
+            "fingerprint": "422359f99bcbbb11",
+            "groups": [
+              [
+                "m1",
+                "m4"
+              ],
+              [
+                "m2",
+                "m3"
+              ],
+              [
+                "m5"
+              ]
+            ],
+            "name": "given_partitions_plus_m5",
+            "order": [
+              "D",
+              "B",
+              "C",
+              "A",
+              "E"
+            ],
+            "segment_points": [
+              {
+                "local_board": null,
+                "local_order": null,
+                "match_counts": {
+                  "A": 1,
+                  "B": 2,
+                  "C": 1
+                },
+                "match_ids": [
+                  "m1",
+                  "m4"
+                ],
+                "name": "given_partitions_plus_m5:g1",
+                "team_points": {
+                  "A": "3",
+                  "B": "3",
+                  "C": "0"
+                }
+              },
+              {
+                "local_board": null,
+                "local_order": null,
+                "match_counts": {
+                  "A": 1,
+                  "C": 1,
+                  "D": 2
+                },
+                "match_ids": [
+                  "m2",
+                  "m3"
+                ],
+                "name": "given_partitions_plus_m5:g2",
+                "team_points": {
+                  "A": "0",
+                  "C": "3",
+                  "D": "3"
+                }
+              },
+              {
+                "local_board": null,
+                "local_order": null,
+                "match_counts": {
+                  "D": 1,
+                  "E": 1
+                },
+                "match_ids": [
+                  "m5"
+                ],
+                "name": "given_partitions_plus_m5:g3",
+                "team_points": {
+                  "D": "0",
+                  "E": "3"
+                }
+              }
+            ]
+          },
+          {
+            "consistent_with_global": true,
+            "fingerprint": "422359f99bcbbb11",
+            "groups": [
+              [
+                "m1",
+                "m2"
+              ],
+              [
+                "m3",
+                "m4"
+              ],
+              [
+                "m5"
+              ]
+            ],
+            "name": "final_three_pairs",
+            "order": [
+              "D",
+              "B",
+              "C",
+              "A",
+              "E"
+            ],
+            "segment_points": [
+              {
+                "local_board": null,
+                "local_order": null,
+                "match_counts": {
+                  "A": 1,
+                  "B": 1,
+                  "C": 1,
+                  "D": 1
+                },
+                "match_ids": [
+                  "m1",
+                  "m2"
+                ],
+                "name": "final_three_pairs:g1",
+                "team_points": {
+                  "A": "3",
+                  "B": "0",
+                  "C": "3",
+                  "D": "0"
+                }
+              },
+              {
+                "local_board": null,
+                "local_order": null,
+                "match_counts": {
+                  "A": 1,
+                  "B": 1,
+                  "C": 1,
+                  "D": 1
+                },
+                "match_ids": [
+                  "m3",
+                  "m4"
+                ],
+                "name": "final_three_pairs:g2",
+                "team_points": {
+                  "A": "0",
+                  "B": "3",
+                  "C": "0",
+                  "D": "3"
+                }
+              },
+              {
+                "local_board": null,
+                "local_order": null,
+                "match_counts": {
+                  "D": 1,
+                  "E": 1
+                },
+                "match_ids": [
+                  "m5"
+                ],
+                "name": "final_three_pairs:g3",
+                "team_points": {
+                  "D": "0",
+                  "E": "3"
+                }
+              }
+            ]
+          },
+          {
+            "consistent_with_global": true,
+            "fingerprint": "422359f99bcbbb11",
+            "groups": [
+              [
+                "m1"
+              ],
+              [
+                "m2"
+              ],
+              [
+                "m3"
+              ],
+              [
+                "m4"
+              ],
+              [
+                "m5"
+              ]
+            ],
+            "name": "final_singletons",
+            "order": [
+              "D",
+              "B",
+              "C",
+              "A",
+              "E"
+            ],
+            "segment_points": [
+              {
+                "local_board": null,
+                "local_order": null,
+                "match_counts": {
+                  "A": 1,
+                  "B": 1
+                },
+                "match_ids": [
+                  "m1"
+                ],
+                "name": "final_singletons:g1",
+                "team_points": {
+                  "A": "3",
+                  "B": "0"
+                }
+              },
+              {
+                "local_board": null,
+                "local_order": null,
+                "match_counts": {
+                  "C": 1,
+                  "D": 1
+                },
+                "match_ids": [
+                  "m2"
+                ],
+                "name": "final_singletons:g2",
+                "team_points": {
+                  "C": "3",
+                  "D": "0"
+                }
+              },
+              {
+                "local_board": null,
+                "local_order": null,
+                "match_counts": {
+                  "A": 1,
+                  "D": 1
+                },
+                "match_ids": [
+                  "m3"
+                ],
+                "name": "final_singletons:g3",
+                "team_points": {
+                  "A": "0",
+                  "D": "3"
+                }
+              },
+              {
+                "local_board": null,
+                "local_order": null,
+                "match_counts": {
+                  "B": 1,
+                  "C": 1
+                },
+                "match_ids": [
+                  "m4"
+                ],
+                "name": "final_singletons:g4",
+                "team_points": {
+                  "B": "3",
+                  "C": "0"
+                }
+              },
+              {
+                "local_board": null,
+                "local_order": null,
+                "match_counts": {
+                  "D": 1,
+                  "E": 1
+                },
+                "match_ids": [
+                  "m5"
+                ],
+                "name": "final_singletons:g5",
+                "team_points": {
+                  "D": "0",
+                  "E": "3"
+                }
+              }
+            ]
+          },
+          {
+            "consistent_with_global": true,
+            "fingerprint": "422359f99bcbbb11",
+            "groups": [
+              [
+                "m5",
+                "m1"
+              ],
+              [
+                "m2",
+                "m4"
+              ],
+              [
+                "m3"
+              ]
+            ],
+            "name": "final_shuffled_groups",
+            "order": [
+              "D",
+              "B",
+              "C",
+              "A",
+              "E"
+            ],
+            "segment_points": [
+              {
+                "local_board": null,
+                "local_order": null,
+                "match_counts": {
+                  "A": 1,
+                  "B": 1,
+                  "D": 1,
+                  "E": 1
+                },
+                "match_ids": [
+                  "m5",
+                  "m1"
+                ],
+                "name": "final_shuffled_groups:g1",
+                "team_points": {
+                  "A": "3",
+                  "B": "0",
+                  "D": "0",
+                  "E": "3"
+                }
+              },
+              {
+                "local_board": null,
+                "local_order": null,
+                "match_counts": {
+                  "B": 1,
+                  "C": 2,
+                  "D": 1
+                },
+                "match_ids": [
+                  "m2",
+                  "m4"
+                ],
+                "name": "final_shuffled_groups:g2",
+                "team_points": {
+                  "B": "3",
+                  "C": "3",
+                  "D": "0"
+                }
+              },
+              {
+                "local_board": null,
+                "local_order": null,
+                "match_counts": {
+                  "A": 1,
+                  "D": 1
+                },
+                "match_ids": [
+                  "m3"
+                ],
+                "name": "final_shuffled_groups:g3",
+                "team_points": {
+                  "A": "0",
+                  "D": "3"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "initial_round": {
+      "description": "rev=1 的 m1..m4，按 scenario.partitions 分批",
+      "naive_explanation": "若每台记分机只对自己分组单独排名，P1 得 [C,A,B]、P2 得 [D,C,A]，重叠球队与加权决胜互不相同；正确做法是分段只合并 pts 局部汇总，opponent_pts 在全局端点计算",
+      "naive_local_rankings": [
+        {
+          "match_ids": [
+            "m1",
+            "m4"
+          ],
+          "naive_order": [
+            "C",
+            "A",
+            "B"
+          ],
+          "rows": [
+            {
+              "key_text": {
+                "fair_play": "1",
+                "opponent_pts": "0",
+                "pts": "3"
+              },
+              "key_values": {
+                "fair_play": "1",
+                "opponent_pts": "0",
+                "pts": "3"
+              },
+              "played": 1,
+              "rank": 1,
+              "reasons": [],
+              "status": "announced",
+              "tainted_keys": {},
+              "team": "C",
+              "tied_with": []
+            },
+            {
+              "key_text": {
+                "fair_play": "0",
+                "opponent_pts": "0",
+                "pts": "3"
+              },
+              "key_values": {
+                "fair_play": "0",
+                "opponent_pts": "0",
+                "pts": "3"
+              },
+              "played": 1,
+              "rank": 2,
+              "reasons": [],
+              "status": "announced",
+              "tainted_keys": {},
+              "team": "A",
+              "tied_with": []
+            },
+            {
+              "key_text": {
+                "fair_play": "3",
+                "opponent_pts": "6",
+                "pts": "0"
+              },
+              "key_values": {
+                "fair_play": "3",
+                "opponent_pts": "6",
+                "pts": "0"
+              },
+              "played": 2,
+              "rank": 3,
+              "reasons": [],
+              "status": "announced",
+              "tainted_keys": {},
+              "team": "B",
+              "tied_with": []
+            }
+          ],
+          "segment": "local-1"
+        },
+        {
+          "match_ids": [
+            "m2",
+            "m3"
+          ],
+          "naive_order": [
+            "D",
+            "C",
+            "A"
+          ],
+          "rows": [
+            {
+              "key_text": {
+                "fair_play": "2",
+                "opponent_pts": "3",
+                "pts": "3"
+              },
+              "key_values": {
+                "fair_play": "2",
+                "opponent_pts": "3",
+                "pts": "3"
+              },
+              "played": 2,
+              "rank": 1,
+              "reasons": [],
+              "status": "announced",
+              "tainted_keys": {},
+              "team": "D",
+              "tied_with": []
+            },
+            {
+              "key_text": {
+                "fair_play": "1",
+                "opponent_pts": "3",
+                "pts": "3"
+              },
+              "key_values": {
+                "fair_play": "1",
+                "opponent_pts": "3",
+                "pts": "3"
+              },
+              "played": 1,
+              "rank": 2,
+              "reasons": [],
+              "status": "announced",
+              "tainted_keys": {},
+              "team": "C",
+              "tied_with": []
+            },
+            {
+              "key_text": {
+                "fair_play": "0",
+                "opponent_pts": "3",
+                "pts": "0"
+              },
+              "key_values": {
+                "fair_play": "0",
+                "opponent_pts": "3",
+                "pts": "0"
+              },
+              "played": 1,
+              "rank": 3,
+              "reasons": [],
+              "status": "announced",
+              "tainted_keys": {},
+              "team": "A",
+              "tied_with": []
+            }
+          ],
+          "segment": "local-2"
+        }
+      ],
+      "verification": {
+        "all_consistent": true,
+        "global_fingerprint": "68b7447ffa3b9edd",
+        "global_order": [
+          "C",
+          "D",
+          "A",
+          "B"
+        ],
+        "program_fingerprint": "58e5cfd612a90068",
+        "strategies": [
+          {
+            "consistent_with_global": true,
+            "fingerprint": "68b7447ffa3b9edd",
+            "groups": [
+              [
+                "m1",
+                "m2",
+                "m3",
+                "m4"
+              ]
+            ],
+            "name": "single_machine_all",
+            "order": [
+              "C",
+              "D",
+              "A",
+              "B"
+            ],
+            "segment_points": [
+              {
+                "local_board": null,
+                "local_order": null,
+                "match_counts": {
+                  "A": 2,
+                  "B": 2,
+                  "C": 2,
+                  "D": 2
+                },
+                "match_ids": [
+                  "m1",
+                  "m2",
+                  "m3",
+                  "m4"
+                ],
+                "name": "single_machine_all:g1",
+                "team_points": {
+                  "A": "3",
+                  "B": "0",
+                  "C": "6",
+                  "D": "3"
+                }
+              }
+            ]
+          },
+          {
+            "consistent_with_global": true,
+            "fingerprint": "68b7447ffa3b9edd",
+            "groups": [
+              [
+                "m1",
+                "m4"
+              ],
+              [
+                "m2",
+                "m3"
+              ]
+            ],
+            "name": "given_partitions",
+            "order": [
+              "C",
+              "D",
+              "A",
+              "B"
+            ],
+            "segment_points": [
+              {
+                "local_board": null,
+                "local_order": null,
+                "match_counts": {
+                  "A": 1,
+                  "B": 2,
+                  "C": 1
+                },
+                "match_ids": [
+                  "m1",
+                  "m4"
+                ],
+                "name": "given_partitions:g1",
+                "team_points": {
+                  "A": "3",
+                  "B": "0",
+                  "C": "3"
+                }
+              },
+              {
+                "local_board": null,
+                "local_order": null,
+                "match_counts": {
+                  "A": 1,
+                  "C": 1,
+                  "D": 2
+                },
+                "match_ids": [
+                  "m2",
+                  "m3"
+                ],
+                "name": "given_partitions:g2",
+                "team_points": {
+                  "A": "0",
+                  "C": "3",
+                  "D": "3"
+                }
+              }
+            ]
+          },
+          {
+            "consistent_with_global": true,
+            "fingerprint": "68b7447ffa3b9edd",
+            "groups": [
+              [
+                "m3",
+                "m2"
+              ],
+              [
+                "m4",
+                "m1"
+              ]
+            ],
+            "name": "reversed_partitions",
+            "order": [
+              "C",
+              "D",
+              "A",
+              "B"
+            ],
+            "segment_points": [
+              {
+                "local_board": null,
+                "local_order": null,
+                "match_counts": {
+                  "A": 1,
+                  "C": 1,
+                  "D": 2
+                },
+                "match_ids": [
+                  "m3",
+                  "m2"
+                ],
+                "name": "reversed_partitions:g1",
+                "team_points": {
+                  "A": "0",
+                  "C": "3",
+                  "D": "3"
+                }
+              },
+              {
+                "local_board": null,
+                "local_order": null,
+                "match_counts": {
+                  "A": 1,
+                  "B": 2,
+                  "C": 1
+                },
+                "match_ids": [
+                  "m4",
+                  "m1"
+                ],
+                "name": "reversed_partitions:g2",
+                "team_points": {
+                  "A": "3",
+                  "B": "0",
+                  "C": "3"
+                }
+              }
+            ]
+          },
+          {
+            "consistent_with_global": true,
+            "fingerprint": "68b7447ffa3b9edd",
+            "groups": [
+              [
+                "m1"
+              ],
+              [
+                "m2"
+              ],
+              [
+                "m3"
+              ],
+              [
+                "m4"
+              ]
+            ],
+            "name": "singletons",
+            "order": [
+              "C",
+              "D",
+              "A",
+              "B"
+            ],
+            "segment_points": [
+              {
+                "local_board": null,
+                "local_order": null,
+                "match_counts": {
+                  "A": 1,
+                  "B": 1
+                },
+                "match_ids": [
+                  "m1"
+                ],
+                "name": "singletons:g1",
+                "team_points": {
+                  "A": "3",
+                  "B": "0"
+                }
+              },
+              {
+                "local_board": null,
+                "local_order": null,
+                "match_counts": {
+                  "C": 1,
+                  "D": 1
+                },
+                "match_ids": [
+                  "m2"
+                ],
+                "name": "singletons:g2",
+                "team_points": {
+                  "C": "3",
+                  "D": "0"
+                }
+              },
+              {
+                "local_board": null,
+                "local_order": null,
+                "match_counts": {
+                  "A": 1,
+                  "D": 1
+                },
+                "match_ids": [
+                  "m3"
+                ],
+                "name": "singletons:g3",
+                "team_points": {
+                  "A": "0",
+                  "D": "3"
+                }
+              },
+              {
+                "local_board": null,
+                "local_order": null,
+                "match_counts": {
+                  "B": 1,
+                  "C": 1
+                },
+                "match_ids": [
+                  "m4"
+                ],
+                "name": "singletons:g4",
+                "team_points": {
+                  "B": "0",
+                  "C": "3"
+                }
+              }
+            ]
+          },
+          {
+            "consistent_with_global": true,
+            "fingerprint": "68b7447ffa3b9edd",
+            "groups": [
+              [
+                "m1",
+                "m2"
+              ],
+              [
+                "m3",
+                "m4"
+              ]
+            ],
+            "name": "cross_pairing",
+            "order": [
+              "C",
+              "D",
+              "A",
+              "B"
+            ],
+            "segment_points": [
+              {
+                "local_board": null,
+                "local_order": null,
+                "match_counts": {
+                  "A": 1,
+                  "B": 1,
+                  "C": 1,
+                  "D": 1
+                },
+                "match_ids": [
+                  "m1",
+                  "m2"
+                ],
+                "name": "cross_pairing:g1",
+                "team_points": {
+                  "A": "3",
+                  "B": "0",
+                  "C": "3",
+                  "D": "0"
+                }
+              },
+              {
+                "local_board": null,
+                "local_order": null,
+                "match_counts": {
+                  "A": 1,
+                  "B": 1,
+                  "C": 1,
+                  "D": 1
+                },
+                "match_ids": [
+                  "m3",
+                  "m4"
+                ],
+                "name": "cross_pairing:g2",
+                "team_points": {
+                  "A": "0",
+                  "B": "0",
+                  "C": "3",
+                  "D": "3"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "source_sha256": "3b9f7ae198bf007f01a223e6cc7ee74867ae06256fd38357d9420d3b5df52fd4",
+  "stages": {
+    "after_m4_correction_m5_pending": {
+      "complete": false,
+      "key_order": [
+        "pts",
+        "opponent_pts",
+        "fair_play"
+      ],
+      "missing_groups": [],
+      "order": [
+        "B",
+        "D",
+        "C",
+        "A"
+      ],
+      "pending_matches": [
+        "m5"
+      ],
+      "provisional": true,
+      "rows": [
+        {
+          "key_text": {
+            "fair_play": "3",
+            "opponent_pts": "6",
+            "pts": "3"
+          },
+          "key_values": {
+            "fair_play": "3",
+            "opponent_pts": "6",
+            "pts": "3"
+          },
+          "played": 2,
+          "rank": 1,
+          "reasons": [],
+          "status": "announced",
+          "tainted_keys": {},
+          "team": "B",
+          "tied_with": []
+        },
+        {
+          "key_text": {
+            "fair_play": "2",
+            "opponent_pts": "6",
+            "pts": "3"
+          },
+          "key_values": {
+            "fair_play": "2",
+            "opponent_pts": "6",
+            "pts": "3"
+          },
+          "played": 2,
+          "rank": 2,
+          "reasons": [],
+          "status": "announced",
+          "tainted_keys": {
+            "opponent_pts": [
+              "m5"
+            ],
+            "pts": [
+              "m5"
+            ]
+          },
+          "team": "D",
+          "tied_with": []
+        },
+        {
+          "key_text": {
+            "fair_play": "1",
+            "opponent_pts": "6",
+            "pts": "3"
+          },
+          "key_values": {
+            "fair_play": "1",
+            "opponent_pts": "6",
+            "pts": "3"
+          },
+          "played": 2,
+          "rank": 3,
+          "reasons": [],
+          "status": "announced",
+          "tainted_keys": {
+            "opponent_pts": [
+              "m5"
+            ]
+          },
+          "team": "C",
+          "tied_with": []
+        },
+        {
+          "key_text": {
+            "fair_play": "0",
+            "opponent_pts": "6",
+            "pts": "3"
+          },
+          "key_values": {
+            "fair_play": "0",
+            "opponent_pts": "6",
+            "pts": "3"
+          },
+          "played": 2,
+          "rank": 4,
+          "reasons": [],
+          "status": "announced",
+          "tainted_keys": {
+            "opponent_pts": [
+              "m5"
+            ]
+          },
+          "team": "A",
+          "tied_with": []
+        }
+      ],
+      "stages": [
+        {
+          "keys": [
+            "pts"
+          ],
+          "order": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "ranks": {
+            "A": 1,
+            "B": 1,
+            "C": 1,
+            "D": 1
+          }
+        },
+        {
+          "keys": [
+            "pts",
+            "opponent_pts"
+          ],
+          "order": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "ranks": {
+            "A": 1,
+            "B": 1,
+            "C": 1,
+            "D": 1
+          }
+        },
+        {
+          "keys": [
+            "pts",
+            "opponent_pts",
+            "fair_play"
+          ],
+          "order": [
+            "B",
+            "D",
+            "C",
+            "A"
+          ],
+          "ranks": {
+            "A": 4,
+            "B": 1,
+            "C": 3,
+            "D": 2
+          }
+        }
+      ],
+      "undecided": []
+    },
+    "final": {
+      "complete": true,
+      "key_order": [
+        "pts",
+        "opponent_pts",
+        "fair_play"
+      ],
+      "missing_groups": [],
+      "order": [
+        "D",
+        "B",
+        "C",
+        "A",
+        "E"
+      ],
+      "pending_matches": [],
+      "provisional": false,
+      "rows": [
+        {
+          "key_text": {
+            "fair_play": "2",
+            "opponent_pts": "9",
+            "pts": "3"
+          },
+          "key_values": {
+            "fair_play": "2",
+            "opponent_pts": "9",
+            "pts": "3"
+          },
+          "played": 3,
+          "rank": 1,
+          "reasons": [],
+          "status": "announced",
+          "tainted_keys": {},
+          "team": "D",
+          "tied_with": []
+        },
+        {
+          "key_text": {
+            "fair_play": "3",
+            "opponent_pts": "6",
+            "pts": "3"
+          },
+          "key_values": {
+            "fair_play": "3",
+            "opponent_pts": "6",
+            "pts": "3"
+          },
+          "played": 2,
+          "rank": 2,
+          "reasons": [],
+          "status": "announced",
+          "tainted_keys": {},
+          "team": "B",
+          "tied_with": []
+        },
+        {
+          "key_text": {
+            "fair_play": "1",
+            "opponent_pts": "6",
+            "pts": "3"
+          },
+          "key_values": {
+            "fair_play": "1",
+            "opponent_pts": "6",
+            "pts": "3"
+          },
+          "played": 2,
+          "rank": 3,
+          "reasons": [],
+          "status": "announced",
+          "tainted_keys": {},
+          "team": "C",
+          "tied_with": []
+        },
+        {
+          "key_text": {
+            "fair_play": "0",
+            "opponent_pts": "6",
+            "pts": "3"
+          },
+          "key_values": {
+            "fair_play": "0",
+            "opponent_pts": "6",
+            "pts": "3"
+          },
+          "played": 2,
+          "rank": 4,
+          "reasons": [],
+          "status": "announced",
+          "tainted_keys": {},
+          "team": "A",
+          "tied_with": []
+        },
+        {
+          "key_text": {
+            "fair_play": "0",
+            "opponent_pts": "3",
+            "pts": "3"
+          },
+          "key_values": {
+            "fair_play": "0",
+            "opponent_pts": "3",
+            "pts": "3"
+          },
+          "played": 1,
+          "rank": 5,
+          "reasons": [],
+          "status": "announced",
+          "tainted_keys": {},
+          "team": "E",
+          "tied_with": []
+        }
+      ],
+      "stages": [
+        {
+          "keys": [
+            "pts"
+          ],
+          "order": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "ranks": {
+            "A": 1,
+            "B": 1,
+            "C": 1,
+            "D": 1,
+            "E": 1
+          }
+        },
+        {
+          "keys": [
+            "pts",
+            "opponent_pts"
+          ],
+          "order": [
+            "D",
+            "A",
+            "B",
+            "C",
+            "E"
+          ],
+          "ranks": {
+            "A": 2,
+            "B": 2,
+            "C": 2,
+            "D": 1,
+            "E": 5
+          }
+        },
+        {
+          "keys": [
+            "pts",
+            "opponent_pts",
+            "fair_play"
+          ],
+          "order": [
+            "D",
+            "B",
+            "C",
+            "A",
+            "E"
+          ],
+          "ranks": {
+            "A": 4,
+            "B": 2,
+            "C": 3,
+            "D": 1,
+            "E": 5
+          }
+        }
+      ],
+      "undecided": []
+    },
+    "rev1_original": {
+      "complete": true,
+      "key_order": [
+        "pts",
+        "opponent_pts",
+        "fair_play"
+      ],
+      "missing_groups": [],
+      "order": [
+        "C",
+        "D",
+        "A",
+        "B"
+      ],
+      "pending_matches": [],
+      "provisional": false,
+      "rows": [
+        {
+          "key_text": {
+            "fair_play": "1",
+            "opponent_pts": "3",
+            "pts": "5"
+          },
+          "key_values": {
+            "fair_play": "1",
+            "opponent_pts": "3",
+            "pts": "5"
+          },
+          "played": 2,
+          "rank": 1,
+          "reasons": [],
+          "status": "announced",
+          "tainted_keys": {},
+          "team": "C",
+          "tied_with": []
+        },
+        {
+          "key_text": {
+            "fair_play": "2",
+            "opponent_pts": "8",
+            "pts": "3"
+          },
+          "key_values": {
+            "fair_play": "2",
+            "opponent_pts": "8",
+            "pts": "3"
+          },
+          "played": 2,
+          "rank": 2,
+          "reasons": [],
+          "status": "announced",
+          "tainted_keys": {},
+          "team": "D",
+          "tied_with": []
+        },
+        {
+          "key_text": {
+            "fair_play": "0",
+            "opponent_pts": "3",
+            "pts": "3"
+          },
+          "key_values": {
+            "fair_play": "0",
+            "opponent_pts": "3",
+            "pts": "3"
+          },
+          "played": 2,
+          "rank": 3,
+          "reasons": [],
+          "status": "announced",
+          "tainted_keys": {},
+          "team": "A",
+          "tied_with": []
+        },
+        {
+          "key_text": {
+            "fair_play": "3",
+            "opponent_pts": "8",
+            "pts": "0"
+          },
+          "key_values": {
+            "fair_play": "3",
+            "opponent_pts": "8",
+            "pts": "0"
+          },
+          "played": 2,
+          "rank": 4,
+          "reasons": [],
+          "status": "announced",
+          "tainted_keys": {},
+          "team": "B",
+          "tied_with": []
+        }
+      ],
+      "stages": [
+        {
+          "keys": [
+            "pts"
+          ],
+          "order": [
+            "C",
+            "A",
+            "D",
+            "B"
+          ],
+          "ranks": {
+            "A": 2,
+            "B": 4,
+            "C": 1,
+            "D": 2
+          }
+        },
+        {
+          "keys": [
+            "pts",
+            "opponent_pts"
+          ],
+          "order": [
+            "C",
+            "D",
+            "A",
+            "B"
+          ],
+          "ranks": {
+            "A": 3,
+            "B": 4,
+            "C": 1,
+            "D": 2
+          }
+        },
+        {
+          "keys": [
+            "pts",
+            "opponent_pts",
+            "fair_play"
+          ],
+          "order": [
+            "C",
+            "D",
+            "A",
+            "B"
+          ],
+          "ranks": {
+            "A": 3,
+            "B": 4,
+            "C": 1,
+            "D": 2
+          }
+        }
+      ],
+      "undecided": []
+    }
+  },
+  "summary": {
+    "algebra_false_claim": true,
+    "correction_stage_order": [
+      "B",
+      "D",
+      "C",
+      "A"
+    ],
+    "event_orders_consistent": true,
+    "final_board": [
+      {
+        "fair_play": "2",
+        "opponent_pts": "9",
+        "pts": "3",
+        "rank": 1,
+        "team": "D"
+      },
+      {
+        "fair_play": "3",
+        "opponent_pts": "6",
+        "pts": "3",
+        "rank": 2,
+        "team": "B"
+      },
+      {
+        "fair_play": "1",
+        "opponent_pts": "6",
+        "pts": "3",
+        "rank": 3,
+        "team": "C"
+      },
+      {
+        "fair_play": "0",
+        "opponent_pts": "6",
+        "pts": "3",
+        "rank": 4,
+        "team": "A"
+      },
+      {
+        "fair_play": "0",
+        "opponent_pts": "3",
+        "pts": "3",
+        "rank": 5,
+        "team": "E"
+      }
+    ],
+    "final_champion": "D",
+    "final_order": [
+      "D",
+      "B",
+      "C",
+      "A",
+      "E"
+    ],
+    "issued_verified": true,
+    "k1_remains_with_C_claimed": true,
+    "k2_status": "claimed",
+    "rev1_champion": "C",
+    "rev1_order": [
+      "C",
+      "D",
+      "A",
+      "B"
+    ],
+    "segments_consistent": true
+  },
+  "timeline": [
+    {
+      "board": {
+        "complete": true,
+        "key_order": [
+          "pts",
+          "opponent_pts",
+          "fair_play"
+        ],
+        "missing_groups": [],
+        "order": [
+          "C",
+          "D",
+          "A",
+          "B"
+        ],
+        "pending_matches": [],
+        "provisional": false,
+        "rows": [
+          {
+            "key_text": {
+              "fair_play": "1",
+              "opponent_pts": "3",
+              "pts": "5"
+            },
+            "key_values": {
+              "fair_play": "1",
+              "opponent_pts": "3",
+              "pts": "5"
+            },
+            "played": 2,
+            "rank": 1,
+            "reasons": [],
+            "status": "announced",
+            "tainted_keys": {},
+            "team": "C",
+            "tied_with": []
+          },
+          {
+            "key_text": {
+              "fair_play": "2",
+              "opponent_pts": "8",
+              "pts": "3"
+            },
+            "key_values": {
+              "fair_play": "2",
+              "opponent_pts": "8",
+              "pts": "3"
+            },
+            "played": 2,
+            "rank": 2,
+            "reasons": [],
+            "status": "announced",
+            "tainted_keys": {},
+            "team": "D",
+            "tied_with": []
+          },
+          {
+            "key_text": {
+              "fair_play": "0",
+              "opponent_pts": "3",
+              "pts": "3"
+            },
+            "key_values": {
+              "fair_play": "0",
+              "opponent_pts": "3",
+              "pts": "3"
+            },
+            "played": 2,
+            "rank": 3,
+            "reasons": [],
+            "status": "announced",
+            "tainted_keys": {},
+            "team": "A",
+            "tied_with": []
+          },
+          {
+            "key_text": {
+              "fair_play": "3",
+              "opponent_pts": "8",
+              "pts": "0"
+            },
+            "key_values": {
+              "fair_play": "3",
+              "opponent_pts": "8",
+              "pts": "0"
+            },
+            "played": 2,
+            "rank": 4,
+            "reasons": [],
+            "status": "announced",
+            "tainted_keys": {},
+            "team": "B",
+            "tied_with": []
+          }
+        ],
+        "stages": [
+          {
+            "keys": [
+              "pts"
+            ],
+            "order": [
+              "C",
+              "A",
+              "D",
+              "B"
+            ],
+            "ranks": {
+              "A": 2,
+              "B": 4,
+              "C": 1,
+              "D": 2
+            }
+          },
+          {
+            "keys": [
+              "pts",
+              "opponent_pts"
+            ],
+            "order": [
+              "C",
+              "D",
+              "A",
+              "B"
+            ],
+            "ranks": {
+              "A": 3,
+              "B": 4,
+              "C": 1,
+              "D": 2
+            }
+          },
+          {
+            "keys": [
+              "pts",
+              "opponent_pts",
+              "fair_play"
+            ],
+            "order": [
+              "C",
+              "D",
+              "A",
+              "B"
+            ],
+            "ranks": {
+              "A": 3,
+              "B": 4,
+              "C": 1,
+              "D": 2
+            }
+          }
+        ],
+        "undecided": []
+      },
+      "event_index": null,
+      "label": "临时榜 rev=1（按最初记录的原裁决复查）",
+      "note": "事件流到达前，组委会已据此发出 rev=1 榜单与 K1 回执",
+      "sanction_adjustments": {
+        "C": -1
+      },
+      "seq": 0,
+      "stage_id": "rev1_issued"
+    },
+    {
+      "board": {
+        "complete": true,
+        "key_order": [
+          "pts",
+          "opponent_pts",
+          "fair_play"
+        ],
+        "missing_groups": [],
+        "order": [
+          "C",
+          "D",
+          "A",
+          "B"
+        ],
+        "pending_matches": [],
+        "provisional": false,
+        "rows": [
+          {
+            "key_text": {
+              "fair_play": "1",
+              "opponent_pts": "3",
+              "pts": "5"
+            },
+            "key_values": {
+              "fair_play": "1",
+              "opponent_pts": "3",
+              "pts": "5"
+            },
+            "played": 2,
+            "rank": 1,
+            "reasons": [],
+            "status": "announced",
+            "tainted_keys": {},
+            "team": "C",
+            "tied_with": []
+          },
+          {
+            "key_text": {
+              "fair_play": "2",
+              "opponent_pts": "8",
+              "pts": "3"
+            },
+            "key_values": {
+              "fair_play": "2",
+              "opponent_pts": "8",
+              "pts": "3"
+            },
+            "played": 2,
+            "rank": 2,
+            "reasons": [],
+            "status": "announced",
+            "tainted_keys": {},
+            "team": "D",
+            "tied_with": []
+          },
+          {
+            "key_text": {
+              "fair_play": "0",
+              "opponent_pts": "3",
+              "pts": "3"
+            },
+            "key_values": {
+              "fair_play": "0",
+              "opponent_pts": "3",
+              "pts": "3"
+            },
+            "played": 2,
+            "rank": 3,
+            "reasons": [],
+            "status": "announced",
+            "tainted_keys": {},
+            "team": "A",
+            "tied_with": []
+          },
+          {
+            "key_text": {
+              "fair_play": "3",
+              "opponent_pts": "8",
+              "pts": "0"
+            },
+            "key_values": {
+              "fair_play": "3",
+              "opponent_pts": "8",
+              "pts": "0"
+            },
+            "played": 2,
+            "rank": 4,
+            "reasons": [],
+            "status": "announced",
+            "tainted_keys": {},
+            "team": "B",
+            "tied_with": []
+          }
+        ],
+        "stages": [
+          {
+            "keys": [
+              "pts"
+            ],
+            "order": [
+              "C",
+              "A",
+              "D",
+              "B"
+            ],
+            "ranks": {
+              "A": 2,
+              "B": 4,
+              "C": 1,
+              "D": 2
+            }
+          },
+          {
+            "keys": [
+              "pts",
+              "opponent_pts"
+            ],
+            "order": [
+              "C",
+              "D",
+              "A",
+              "B"
+            ],
+            "ranks": {
+              "A": 3,
+              "B": 4,
+              "C": 1,
+              "D": 2
+            }
+          },
+          {
+            "keys": [
+              "pts",
+              "opponent_pts",
+              "fair_play"
+            ],
+            "order": [
+              "C",
+              "D",
+              "A",
+              "B"
+            ],
+            "ranks": {
+              "A": 3,
+              "B": 4,
+              "C": 1,
+              "D": 2
+            }
+          }
+        ],
+        "undecided": []
+      },
+      "event_index": 0,
+      "label": "事件0: 重复重送 m2（幂等）",
+      "note": "",
+      "sanction_adjustments": {
+        "C": -1
+      },
+      "seq": 1,
+      "stage_id": "after_event_0_duplicate"
+    },
+    {
+      "board": {
+        "complete": true,
+        "key_order": [
+          "pts",
+          "opponent_pts",
+          "fair_play"
+        ],
+        "missing_groups": [],
+        "order": [
+          "C",
+          "D",
+          "A",
+          "B"
+        ],
+        "pending_matches": [],
+        "provisional": false,
+        "rows": [
+          {
+            "key_text": {
+              "fair_play": "1",
+              "opponent_pts": "3",
+              "pts": "6"
+            },
+            "key_values": {
+              "fair_play": "1",
+              "opponent_pts": "3",
+              "pts": "6"
+            },
+            "played": 2,
+            "rank": 1,
+            "reasons": [],
+            "status": "announced",
+            "tainted_keys": {},
+            "team": "C",
+            "tied_with": []
+          },
+          {
+            "key_text": {
+              "fair_play": "2",
+              "opponent_pts": "9",
+              "pts": "3"
+            },
+            "key_values": {
+              "fair_play": "2",
+              "opponent_pts": "9",
+              "pts": "3"
+            },
+            "played": 2,
+            "rank": 2,
+            "reasons": [],
+            "status": "announced",
+            "tainted_keys": {},
+            "team": "D",
+            "tied_with": []
+          },
+          {
+            "key_text": {
+              "fair_play": "0",
+              "opponent_pts": "3",
+              "pts": "3"
+            },
+            "key_values": {
+              "fair_play": "0",
+              "opponent_pts": "3",
+              "pts": "3"
+            },
+            "played": 2,
+            "rank": 3,
+            "reasons": [],
+            "status": "announced",
+            "tainted_keys": {},
+            "team": "A",
+            "tied_with": []
+          },
+          {
+            "key_text": {
+              "fair_play": "3",
+              "opponent_pts": "9",
+              "pts": "0"
+            },
+            "key_values": {
+              "fair_play": "3",
+              "opponent_pts": "9",
+              "pts": "0"
+            },
+            "played": 2,
+            "rank": 4,
+            "reasons": [],
+            "status": "announced",
+            "tainted_keys": {},
+            "team": "B",
+            "tied_with": []
+          }
+        ],
+        "stages": [
+          {
+            "keys": [
+              "pts"
+            ],
+            "order": [
+              "C",
+              "A",
+              "D",
+              "B"
+            ],
+            "ranks": {
+              "A": 2,
+              "B": 4,
+              "C": 1,
+              "D": 2
+            }
+          },
+          {
+            "keys": [
+              "pts",
+              "opponent_pts"
+            ],
+            "order": [
+              "C",
+              "D",
+              "A",
+              "B"
+            ],
+            "ranks": {
+              "A": 3,
+              "B": 4,
+              "C": 1,
+              "D": 2
+            }
+          },
+          {
+            "keys": [
+              "pts",
+              "opponent_pts",
+              "fair_play"
+            ],
+            "order": [
+              "C",
+              "D",
+              "A",
+              "B"
+            ],
+            "ranks": {
+              "A": 3,
+              "B": 4,
+              "C": 1,
+              "D": 2
+            }
+          }
+        ],
+        "undecided": []
+      },
+      "event_index": 1,
+      "label": "事件1: 判罚取消核对 m4/C",
+      "note": "",
+      "sanction_adjustments": {},
+      "seq": 2,
+      "stage_id": "after_event_1_discipline_revoked"
+    },
+    {
+      "board": {
+        "complete": false,
+        "key_order": [
+          "pts",
+          "opponent_pts",
+          "fair_play"
+        ],
+        "missing_groups": [],
+        "order": [
+          "C",
+          "D",
+          "A",
+          "B"
+        ],
+        "pending_matches": [
+          "m5"
+        ],
+        "provisional": true,
+        "rows": [
+          {
+            "key_text": {
+              "fair_play": "1",
+              "opponent_pts": "3",
+              "pts": "6"
+            },
+            "key_values": {
+              "fair_play": "1",
+              "opponent_pts": "3",
+              "pts": "6"
+            },
+            "played": 2,
+            "rank": 1,
+            "reasons": [],
+            "status": "announced",
+            "tainted_keys": {
+              "opponent_pts": [
+                "m5"
+              ]
+            },
+            "team": "C",
+            "tied_with": []
+          },
+          {
+            "key_text": {
+              "fair_play": "2",
+              "opponent_pts": "9",
+              "pts": "3"
+            },
+            "key_values": {
+              "fair_play": "2",
+              "opponent_pts": "9",
+              "pts": "3"
+            },
+            "played": 2,
+            "rank": 2,
+            "reasons": [],
+            "status": "announced",
+            "tainted_keys": {
+              "opponent_pts": [
+                "m5"
+              ],
+              "pts": [
+                "m5"
+              ]
+            },
+            "team": "D",
+            "tied_with": []
+          },
+          {
+            "key_text": {
+              "fair_play": "0",
+              "opponent_pts": "3",
+              "pts": "3"
+            },
+            "key_values": {
+              "fair_play": "0",
+              "opponent_pts": "3",
+              "pts": "3"
+            },
+            "played": 2,
+            "rank": 3,
+            "reasons": [],
+            "status": "announced",
+            "tainted_keys": {
+              "opponent_pts": [
+                "m5"
+              ]
+            },
+            "team": "A",
+            "tied_with": []
+          },
+          {
+            "key_text": {
+              "fair_play": "3",
+              "opponent_pts": "9",
+              "pts": "0"
+            },
+            "key_values": {
+              "fair_play": "3",
+              "opponent_pts": "9",
+              "pts": "0"
+            },
+            "played": 2,
+            "rank": 4,
+            "reasons": [],
+            "status": "announced",
+            "tainted_keys": {},
+            "team": "B",
+            "tied_with": []
+          }
+        ],
+        "stages": [
+          {
+            "keys": [
+              "pts"
+            ],
+            "order": [
+              "C",
+              "A",
+              "D",
+              "B"
+            ],
+            "ranks": {
+              "A": 2,
+              "B": 4,
+              "C": 1,
+              "D": 2
+            }
+          },
+          {
+            "keys": [
+              "pts",
+              "opponent_pts"
+            ],
+            "order": [
+              "C",
+              "D",
+              "A",
+              "B"
+            ],
+            "ranks": {
+              "A": 3,
+              "B": 4,
+              "C": 1,
+              "D": 2
+            }
+          },
+          {
+            "keys": [
+              "pts",
+              "opponent_pts",
+              "fair_play"
+            ],
+            "order": [
+              "C",
+              "D",
+              "A",
+              "B"
+            ],
+            "ranks": {
+              "A": 3,
+              "B": 4,
+              "C": 1,
+              "D": 2
+            }
+          }
+        ],
+        "undecided": []
+      },
+      "event_index": 2,
+      "label": "事件2: m5 登记待定（D）",
+      "note": "",
+      "sanction_adjustments": {},
+      "seq": 3,
+      "stage_id": "after_event_2_pending"
+    },
+    {
+      "board": {
+        "complete": false,
+        "key_order": [
+          "pts",
+          "opponent_pts",
+          "fair_play"
+        ],
+        "missing_groups": [],
+        "order": [
+          "B",
+          "D",
+          "C",
+          "A"
+        ],
+        "pending_matches": [
+          "m5"
+        ],
+        "provisional": true,
+        "rows": [
+          {
+            "key_text": {
+              "fair_play": "3",
+              "opponent_pts": "6",
+              "pts": "3"
+            },
+            "key_values": {
+              "fair_play": "3",
+              "opponent_pts": "6",
+              "pts": "3"
+            },
+            "played": 2,
+            "rank": 1,
+            "reasons": [],
+            "status": "announced",
+            "tainted_keys": {},
+            "team": "B",
+            "tied_with": []
+          },
+          {
+            "key_text": {
+              "fair_play": "2",
+              "opponent_pts": "6",
+              "pts": "3"
+            },
+            "key_values": {
+              "fair_play": "2",
+              "opponent_pts": "6",
+              "pts": "3"
+            },
+            "played": 2,
+            "rank": 2,
+            "reasons": [],
+            "status": "announced",
+            "tainted_keys": {
+              "opponent_pts": [
+                "m5"
+              ],
+              "pts": [
+                "m5"
+              ]
+            },
+            "team": "D",
+            "tied_with": []
+          },
+          {
+            "key_text": {
+              "fair_play": "1",
+              "opponent_pts": "6",
+              "pts": "3"
+            },
+            "key_values": {
+              "fair_play": "1",
+              "opponent_pts": "6",
+              "pts": "3"
+            },
+            "played": 2,
+            "rank": 3,
+            "reasons": [],
+            "status": "announced",
+            "tainted_keys": {
+              "opponent_pts": [
+                "m5"
+              ]
+            },
+            "team": "C",
+            "tied_with": []
+          },
+          {
+            "key_text": {
+              "fair_play": "0",
+              "opponent_pts": "6",
+              "pts": "3"
+            },
+            "key_values": {
+              "fair_play": "0",
+              "opponent_pts": "6",
+              "pts": "3"
+            },
+            "played": 2,
+            "rank": 4,
+            "reasons": [],
+            "status": "announced",
+            "tainted_keys": {
+              "opponent_pts": [
+                "m5"
+              ]
+            },
+            "team": "A",
+            "tied_with": []
+          }
+        ],
+        "stages": [
+          {
+            "keys": [
+              "pts"
+            ],
+            "order": [
+              "A",
+              "B",
+              "C",
+              "D"
+            ],
+            "ranks": {
+              "A": 1,
+              "B": 1,
+              "C": 1,
+              "D": 1
+            }
+          },
+          {
+            "keys": [
+              "pts",
+              "opponent_pts"
+            ],
+            "order": [
+              "A",
+              "B",
+              "C",
+              "D"
+            ],
+            "ranks": {
+              "A": 1,
+              "B": 1,
+              "C": 1,
+              "D": 1
+            }
+          },
+          {
+            "keys": [
+              "pts",
+              "opponent_pts",
+              "fair_play"
+            ],
+            "order": [
+              "B",
+              "D",
+              "C",
+              "A"
+            ],
+            "ranks": {
+              "A": 4,
+              "B": 1,
+              "C": 3,
+              "D": 2
+            }
+          }
+        ],
+        "undecided": []
+      },
+      "event_index": 3,
+      "label": "事件3: m4 比分更正为 1:0",
+      "note": "",
+      "sanction_adjustments": {},
+      "seq": 4,
+      "stage_id": "after_event_3_score_correction"
+    },
+    {
+      "board": {
+        "complete": true,
+        "key_order": [
+          "pts",
+          "opponent_pts",
+          "fair_play"
+        ],
+        "missing_groups": [],
+        "order": [
+          "D",
+          "B",
+          "C",
+          "A",
+          "E"
+        ],
+        "pending_matches": [],
+        "provisional": false,
+        "rows": [
+          {
+            "key_text": {
+              "fair_play": "2",
+              "opponent_pts": "9",
+              "pts": "3"
+            },
+            "key_values": {
+              "fair_play": "2",
+              "opponent_pts": "9",
+              "pts": "3"
+            },
+            "played": 3,
+            "rank": 1,
+            "reasons": [],
+            "status": "announced",
+            "tainted_keys": {},
+            "team": "D",
+            "tied_with": []
+          },
+          {
+            "key_text": {
+              "fair_play": "3",
+              "opponent_pts": "6",
+              "pts": "3"
+            },
+            "key_values": {
+              "fair_play": "3",
+              "opponent_pts": "6",
+              "pts": "3"
+            },
+            "played": 2,
+            "rank": 2,
+            "reasons": [],
+            "status": "announced",
+            "tainted_keys": {},
+            "team": "B",
+            "tied_with": []
+          },
+          {
+            "key_text": {
+              "fair_play": "1",
+              "opponent_pts": "6",
+              "pts": "3"
+            },
+            "key_values": {
+              "fair_play": "1",
+              "opponent_pts": "6",
+              "pts": "3"
+            },
+            "played": 2,
+            "rank": 3,
+            "reasons": [],
+            "status": "announced",
+            "tainted_keys": {},
+            "team": "C",
+            "tied_with": []
+          },
+          {
+            "key_text": {
+              "fair_play": "0",
+              "opponent_pts": "6",
+              "pts": "3"
+            },
+            "key_values": {
+              "fair_play": "0",
+              "opponent_pts": "6",
+              "pts": "3"
+            },
+            "played": 2,
+            "rank": 4,
+            "reasons": [],
+            "status": "announced",
+            "tainted_keys": {},
+            "team": "A",
+            "tied_with": []
+          },
+          {
+            "key_text": {
+              "fair_play": "0",
+              "opponent_pts": "3",
+              "pts": "3"
+            },
+            "key_values": {
+              "fair_play": "0",
+              "opponent_pts": "3",
+              "pts": "3"
+            },
+            "played": 1,
+            "rank": 5,
+            "reasons": [],
+            "status": "announced",
+            "tainted_keys": {},
+            "team": "E",
+            "tied_with": []
+          }
+        ],
+        "stages": [
+          {
+            "keys": [
+              "pts"
+            ],
+            "order": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E"
+            ],
+            "ranks": {
+              "A": 1,
+              "B": 1,
+              "C": 1,
+              "D": 1,
+              "E": 1
+            }
+          },
+          {
+            "keys": [
+              "pts",
+              "opponent_pts"
+            ],
+            "order": [
+              "D",
+              "A",
+              "B",
+              "C",
+              "E"
+            ],
+            "ranks": {
+              "A": 2,
+              "B": 2,
+              "C": 2,
+              "D": 1,
+              "E": 5
+            }
+          },
+          {
+            "keys": [
+              "pts",
+              "opponent_pts",
+              "fair_play"
+            ],
+            "order": [
+              "D",
+              "B",
+              "C",
+              "A",
+              "E"
+            ],
+            "ranks": {
+              "A": 4,
+              "B": 2,
+              "C": 3,
+              "D": 1,
+              "E": 5
+            }
+          }
+        ],
+        "undecided": []
+      },
+      "event_index": 4,
+      "label": "事件4: m5 完赛",
+      "note": "",
+      "sanction_adjustments": {},
+      "seq": 5,
+      "stage_id": "after_event_4_final"
+    }
+  ],
+  "undecided_distinction": {
+    "correction_stage_pending_matches": [
+      "m5"
+    ],
+    "correction_stage_provisional_order": [
+      "B",
+      "D",
+      "C",
+      "A"
+    ],
+    "correction_stage_tainted": {
+      "A": {
+        "opponent_pts": [
+          "m5"
+        ]
+      },
+      "C": {
+        "opponent_pts": [
+          "m5"
+        ]
+      },
+      "D": {
+        "opponent_pts": [
+          "m5"
+        ],
+        "pts": [
+          "m5"
+        ]
+      }
+    },
+    "explanation": "m4 更正到达时 m5（D/E 组对手数据）仍为 pending：按完赛记录算出的临时次序为 B,D,C,A，其中 D 的 pts/opponent_pts 依赖未完成的 m5，B 与 D 的先后不能最终宣布；m5 final 到达后全部比较键确定，最终可宣布名次为 D,B,C,A,E。另有场次不足的球队按语言规则列为 undecided（本场景最终五队均满足门槛）。",
+    "final_announced": [
+      {
+        "keys": {
+          "fair_play": "2",
+          "opponent_pts": "9",
+          "pts": "3"
+        },
+        "rank": 1,
+        "team": "D"
+      },
+      {
+        "keys": {
+          "fair_play": "3",
+          "opponent_pts": "6",
+          "pts": "3"
+        },
+        "rank": 2,
+        "team": "B"
+      },
+      {
+        "keys": {
+          "fair_play": "1",
+          "opponent_pts": "6",
+          "pts": "3"
+        },
+        "rank": 3,
+        "team": "C"
+      },
+      {
+        "keys": {
+          "fair_play": "0",
+          "opponent_pts": "6",
+          "pts": "3"
+        },
+        "rank": 4,
+        "team": "A"
+      },
+      {
+        "keys": {
+          "fair_play": "0",
+          "opponent_pts": "3",
+          "pts": "3"
+        },
+        "rank": 5,
+        "team": "E"
+      }
+    ]
+  }
+}

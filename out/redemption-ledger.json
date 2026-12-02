@@ -1,0 +1,40 @@
+{
+  "issued_revisions": [
+    {
+      "claimed": true,
+      "place": 1,
+      "rev": 1,
+      "team": "C",
+      "token": "K1"
+    }
+  ],
+  "tokens": [
+    {
+      "history": [],
+      "rank_at_issue": 1,
+      "source_rev": 1,
+      "status": "claimed",
+      "team": "C",
+      "token": "K1"
+    },
+    {
+      "history": [
+        {
+          "action": "issue",
+          "rank": 1,
+          "rev": 2
+        },
+        {
+          "action": "claim",
+          "rank": 1,
+          "rev": 2
+        }
+      ],
+      "rank_at_issue": 1,
+      "source_rev": 2,
+      "status": "claimed",
+      "team": "D",
+      "token": "K2"
+    }
+  ]
+}
